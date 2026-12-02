@@ -38,3 +38,5 @@ Ejecuta todas las celdas en orden (requiere Java instalado para Spark y conexió
 # Integrantes
 - Josue Sifuentes Valdez
 - Daniel Croche Soto
+- Marco Antonio Galicia Flores
+  
